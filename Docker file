@@ -1,0 +1,5 @@
+FROM nginx
+MAINTAINER Venu Madhav
+LABEL this is movie tickt booking site
+EXPOSE 80
+COPY index.html /usr/share/nginx/html
